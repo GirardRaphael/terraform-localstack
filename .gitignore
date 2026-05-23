@@ -1,0 +1,14 @@
+.env
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!example.tfvars
+crash.log
+crash.*.log
+*.tfplan
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+localstack-data/
+sample-upload.txt
